@@ -1,0 +1,4 @@
+.netlify/
+__pycache__/
+*.pyc
+Follow_the_Money_SP500.xlsx
